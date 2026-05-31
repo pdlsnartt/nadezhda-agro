@@ -22,6 +22,7 @@ export const translations = {
       products: "Продукция",
       suppliers: "Поставщикам",
       careers: "Вакансии",
+      game: "Игра",
     },
     company: {
       fullName: "Закрытое акционерное общество «Надежда»",
@@ -75,6 +76,11 @@ export const translations = {
       careerText:
         "Предприятие нуждается в специалистах, которые понимают производство, умеют работать на результат и готовы развиваться в аграрной отрасли.",
       careerCta: "Смотреть вакансии",
+      gameEyebrow: "Игра для детей",
+      gameTitle: "Познакомьтесь с аграрным миром в игре",
+      gameText:
+        "Собирайте полезные культуры, замечайте помехи на поле и улучшайте свой результат. Небольшая игра помогает детям познакомиться с сельским хозяйством в лёгкой и увлекательной форме.",
+      gameCta: "Перейти к игре",
       quickDirections: [
         "зерновые культуры",
         "зернобобовые культуры",
@@ -205,26 +211,56 @@ export const translations = {
       openingsText:
         "Направления сформированы по производственному профилю предприятия и структуре работ, описанной в материалах проекта.",
       apply: "Откликнуться",
+      salary: "Заработная плата",
+      experience: "Требуемый стаж",
+      skills: "Необходимые навыки",
+      responsibilities: "Обязанности",
+      requirements: "Требования",
+      conditions: "Условия",
       vacancies: {
         agronomist: {
           title: "Агроном",
           department: "Растениеводство",
           text: "Планирование полевых работ, контроль технологии выращивания культур, участие в оценке урожайности.",
+          salaryRange: "от 70 000 до 100 000 руб.",
+          experience: "от 2 лет",
+          skills: ["агрономия", "полевой контроль", "оценка урожайности"],
+          responsibilities: ["Планировать сезонные полевые работы.", "Контролировать соблюдение технологий выращивания культур."],
+          requirements: ["Профильное образование.", "Уверенная работа с производственной документацией."],
+          conditions: ["Официальное оформление.", "Работа на территории предприятия."],
         },
         machineOperator: {
           title: "Механизатор",
           department: "Производство",
           text: "Работа с сельскохозяйственной техникой, обслуживание машин, участие в сезонных полевых работах.",
+          salaryRange: "от 65 000 до 110 000 руб.",
+          experience: "от 1 года",
+          skills: ["сельхозтехника", "техническое обслуживание", "полевые работы"],
+          responsibilities: ["Управлять сельскохозяйственной техникой.", "Проводить осмотр и базовое обслуживание машин."],
+          requirements: ["Удостоверение тракториста-машиниста.", "Ответственное отношение к технике."],
+          conditions: ["Официальное оформление.", "Сезонная нагрузка учитывается в оплате."],
         },
         accountingSpecialist: {
           title: "Специалист по учёту продукции",
           department: "Экономический отдел",
           text: "Сопровождение первичных документов, учёт партий продукции, взаимодействие с производственными службами.",
+          salaryRange: "от 50 000 до 70 000 руб.",
+          experience: "от 1 года",
+          skills: ["первичные документы", "учёт партий", "внимательность"],
+          responsibilities: ["Вести учёт движения партий продукции.", "Готовить и проверять первичные документы."],
+          requirements: ["Опыт работы с учётной документацией.", "Уверенное владение офисными программами."],
+          conditions: ["Официальное оформление.", "Стабильный рабочий график."],
         },
         livestockSpecialist: {
           title: "Зоотехник",
           department: "Животноводство",
           text: "Контроль условий содержания животных, показателей продуктивности и производственной дисциплины.",
+          salaryRange: "от 65 000 до 90 000 руб.",
+          experience: "от 2 лет",
+          skills: ["животноводство", "контроль продуктивности", "производственная дисциплина"],
+          responsibilities: ["Контролировать условия содержания животных.", "Отслеживать показатели продуктивности поголовья."],
+          requirements: ["Профильное образование.", "Опыт работы в молочном животноводстве."],
+          conditions: ["Официальное оформление.", "Работа рядом с производственным участком."],
         },
       },
       benefits: {
@@ -272,6 +308,10 @@ export const translations = {
       },
     },
     game: {
+      pageEyebrow: "Игра для детей",
+      pageTitle: "Игра для детей: Собери урожай",
+      pageIntro:
+        "Интерактивная мини-игра поможет детям в простой и увлекательной форме познакомиться с аграрной тематикой, урожаем и сельским хозяйством.",
       eyebrow: "Мини-игра",
       title: "Собери урожай",
       intro:
@@ -327,6 +367,7 @@ export const translations = {
       products: "Products",
       suppliers: "For Suppliers",
       careers: "Careers",
+      game: "Game",
     },
     company: {
       fullName: "Closed Joint-Stock Company Nadezhda",
@@ -380,6 +421,11 @@ export const translations = {
       careerText:
         "The enterprise needs specialists who understand production, work for results and are ready to grow in agriculture.",
       careerCta: "View vacancies",
+      gameEyebrow: "Game for children",
+      gameTitle: "Explore agriculture through play",
+      gameText:
+        "Collect useful crops, notice obstacles in the field and improve your score. This small game introduces children to agriculture in a light and engaging way.",
+      gameCta: "Play the game",
       quickDirections: [
         "grain crops",
         "leguminous crops",
@@ -509,26 +555,56 @@ export const translations = {
       openingsText:
         "The roles are based on the enterprise's production profile and the work structure described in the project materials.",
       apply: "Apply",
+      salary: "Salary range",
+      experience: "Required experience",
+      skills: "Required skills",
+      responsibilities: "Responsibilities",
+      requirements: "Requirements",
+      conditions: "Conditions",
       vacancies: {
         agronomist: {
           title: "Agronomist",
           department: "Crop production",
           text: "Planning field work, monitoring crop cultivation technology and participating in yield assessment.",
+          salaryRange: "RUB 70,000 to 100,000",
+          experience: "2+ years",
+          skills: ["agronomy", "field monitoring", "yield assessment"],
+          responsibilities: ["Plan seasonal field work.", "Monitor compliance with crop cultivation technologies."],
+          requirements: ["Relevant professional education.", "Confidence working with production documentation."],
+          conditions: ["Official employment.", "Work at the enterprise location."],
         },
         machineOperator: {
           title: "Machine operator",
           department: "Production",
           text: "Working with agricultural machinery, maintaining equipment and participating in seasonal field work.",
+          salaryRange: "RUB 65,000 to 110,000",
+          experience: "1+ year",
+          skills: ["agricultural machinery", "maintenance", "field work"],
+          responsibilities: ["Operate agricultural machinery.", "Inspect machines and perform basic maintenance."],
+          requirements: ["Tractor operator certificate.", "Responsible approach to machinery."],
+          conditions: ["Official employment.", "Seasonal workload is reflected in pay."],
         },
         accountingSpecialist: {
           title: "Product accounting specialist",
           department: "Economic department",
           text: "Supporting primary documents, accounting for product batches and interacting with production teams.",
+          salaryRange: "RUB 50,000 to 70,000",
+          experience: "1+ year",
+          skills: ["primary documents", "batch accounting", "attention to detail"],
+          responsibilities: ["Track product batch movement.", "Prepare and verify primary documents."],
+          requirements: ["Experience with accounting documentation.", "Confidence using office software."],
+          conditions: ["Official employment.", "Stable work schedule."],
         },
         livestockSpecialist: {
           title: "Livestock specialist",
           department: "Livestock farming",
           text: "Monitoring animal keeping conditions, productivity indicators and production discipline.",
+          salaryRange: "RUB 65,000 to 90,000",
+          experience: "2+ years",
+          skills: ["livestock farming", "productivity monitoring", "production discipline"],
+          responsibilities: ["Monitor animal keeping conditions.", "Track livestock productivity indicators."],
+          requirements: ["Relevant professional education.", "Experience in dairy livestock farming."],
+          conditions: ["Official employment.", "Work close to the production site."],
         },
       },
       benefits: {
@@ -576,6 +652,10 @@ export const translations = {
       },
     },
     game: {
+      pageEyebrow: "Game for children",
+      pageTitle: "Game for children: Harvest Run",
+      pageIntro:
+        "This interactive mini-game helps children discover agriculture, harvests and farming in a simple and engaging way.",
       eyebrow: "Mini-game",
       title: "Harvest Run",
       intro:

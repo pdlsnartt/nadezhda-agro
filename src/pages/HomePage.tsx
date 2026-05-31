@@ -1,8 +1,7 @@
-import { ArrowRight, ChevronRight } from "lucide-react";
+import { ArrowRight, ChevronRight, Gamepad2 } from "lucide-react";
 import { Link } from "react-router-dom";
 import AnimatedSection from "../components/AnimatedSection";
 import DirectionCard from "../components/DirectionCard";
-import HarvestGame from "../components/HarvestGame";
 import ProductCalculator from "../components/ProductCalculator";
 import SectionHeading from "../components/SectionHeading";
 import { useLanguage } from "../context/LanguageProvider";
@@ -92,7 +91,18 @@ export default function HomePage() {
 
       <AnimatedSection className="py-20">
         <div className="container-shell">
-          <HarvestGame />
+          <div className="game-promo grid gap-8 rounded-[8px] p-8 shadow-theme md:p-10 lg:grid-cols-[1fr_auto] lg:items-center">
+            <div>
+              <p className="text-sm font-bold uppercase tracking-[0.18em] text-[var(--color-accent-strong)]">{t.home.gameEyebrow}</p>
+              <h2 className="text-primary mt-3 text-3xl font-extrabold md:text-4xl">{t.home.gameTitle}</h2>
+              <p className="text-muted mt-4 max-w-3xl leading-8">{t.home.gameText}</p>
+            </div>
+            <Link to="/game" className="btn-primary inline-flex items-center justify-center gap-2 rounded-full px-6 py-4 font-bold transition">
+              <Gamepad2 size={20} />
+              {t.home.gameCta}
+              <ArrowRight size={18} />
+            </Link>
+          </div>
         </div>
       </AnimatedSection>
 

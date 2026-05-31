@@ -126,7 +126,17 @@ export const supplierStepKeys = [
   { key: "delivery", icon: Tractor },
 ] as const;
 
-export const vacancyKeys = ["agronomist", "machineOperator", "accountingSpecialist", "livestockSpecialist"] as const;
+export type Vacancy = {
+  id: "agronomist" | "machineOperator" | "accountingSpecialist" | "livestockSpecialist";
+  category: "crop" | "livestock" | "administrative";
+};
+
+export const vacancies: Vacancy[] = [
+  { id: "agronomist", category: "crop" },
+  { id: "machineOperator", category: "crop" },
+  { id: "accountingSpecialist", category: "administrative" },
+  { id: "livestockSpecialist", category: "livestock" },
+];
 
 export const careerBenefitKeys = [
   { key: "mentoring", icon: BriefcaseBusiness },

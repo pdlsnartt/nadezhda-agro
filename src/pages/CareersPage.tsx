@@ -1,8 +1,8 @@
-import { Mail } from "lucide-react";
+import { BadgeDollarSign, BriefcaseBusiness, CheckCircle2, Mail } from "lucide-react";
 import AnimatedSection from "../components/AnimatedSection";
 import SectionHeading from "../components/SectionHeading";
 import { useLanguage } from "../context/LanguageProvider";
-import { careerBenefitKeys, pagePhotos, vacancyKeys } from "../data/company";
+import { careerBenefitKeys, pagePhotos, vacancies } from "../data/company";
 
 export default function CareersPage() {
   const { t } = useLanguage();
@@ -26,19 +26,70 @@ export default function CareersPage() {
             </div>
           </div>
           <div className="mt-12 grid gap-6 md:grid-cols-2">
-            {vacancyKeys.map((key) => (
-              <article key={key} className="rounded-[8px] bg-surface p-7 shadow-theme">
+            {vacancies.map(({ id }) => {
+              const vacancy = t.careers.vacancies[id];
+
+              return (
+              <article key={id} className="rounded-[8px] bg-surface p-7 shadow-theme">
                 <p className="text-sm font-bold uppercase tracking-[0.16em] text-[var(--color-accent-strong)]">
-                  {t.careers.vacancies[key].department}
+                  {vacancy.department}
                 </p>
-                <h2 className="text-primary mt-3 text-2xl font-extrabold">{t.careers.vacancies[key].title}</h2>
-                <p className="text-muted mt-4 leading-7">{t.careers.vacancies[key].text}</p>
+                <h2 className="text-primary mt-3 text-2xl font-extrabold">{vacancy.title}</h2>
+                <p className="text-muted mt-4 leading-7">{vacancy.text}</p>
+
+                <div className="mt-6 grid gap-4 border-y border-soft py-5 sm:grid-cols-2">
+                  <div className="flex gap-3">
+                    <BadgeDollarSign className="shrink-0 text-brand-readable" size={22} />
+                    <div>
+                      <p className="text-muted text-sm">{t.careers.salary}</p>
+                      <p className="text-primary mt-1 font-extrabold">{vacancy.salaryRange}</p>
+                    </div>
+                  </div>
+                  <div className="flex gap-3">
+                    <BriefcaseBusiness className="shrink-0 text-brand-readable" size={22} />
+                    <div>
+                      <p className="text-muted text-sm">{t.careers.experience}</p>
+                      <p className="text-primary mt-1 font-extrabold">{vacancy.experience}</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="mt-5">
+                  <h3 className="text-primary font-extrabold">{t.careers.skills}</h3>
+                  <div className="mt-3 flex flex-wrap gap-2">
+                    {vacancy.skills.map((skill) => (
+                      <span key={skill} className="rounded-full bg-[var(--color-brand-soft)] px-3 py-2 text-sm font-semibold text-brand-readable">
+                        {skill}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+
+                {[
+                  [t.careers.responsibilities, vacancy.responsibilities],
+                  [t.careers.requirements, vacancy.requirements],
+                  [t.careers.conditions, vacancy.conditions],
+                ].map(([title, items]) => (
+                  <div key={title as string} className="mt-5">
+                    <h3 className="text-primary font-extrabold">{title}</h3>
+                    <ul className="text-muted mt-3 grid gap-2 text-sm leading-6">
+                      {(items as readonly string[]).map((item) => (
+                        <li key={item} className="flex gap-2">
+                          <CheckCircle2 className="mt-1 shrink-0 text-brand-readable" size={15} />
+                          <span>{item}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+
                 <a href={`mailto:${t.common.contactEmail}`} className="btn-primary mt-6 inline-flex items-center gap-2 rounded-full px-5 py-3 font-bold transition">
                   <Mail size={18} />
                   {t.careers.apply}
                 </a>
               </article>
-            ))}
+              );
+            })}
           </div>
         </div>
       </AnimatedSection>

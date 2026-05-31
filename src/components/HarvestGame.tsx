@@ -15,14 +15,16 @@ const difficultyConfig: Record<Difficulty, { cells: number; duration: number; st
 };
 
 const usefulTypes = [
-  { kind: "grain", label: "W", points: 10 },
-  { kind: "beet", label: "B", points: 15 },
-  { kind: "oilseed", label: "O", points: 20 },
+  { kind: "wheat", label: "🌾", points: 10 },
+  { kind: "beet", label: "🫜", points: 15 },
+  { kind: "seeds", label: "🌻", points: 20 },
+  { kind: "milk", label: "🥛", points: 15 },
+  { kind: "sun", label: "☀️", points: 10 },
 ] as const;
 
 const harmfulTypes = [
-  { kind: "weed", label: "!", points: -10 },
-  { kind: "dry", label: "X", points: -15 },
+  { kind: "weed", label: "🌿", points: -10 },
+  { kind: "rock", label: "🪨", points: -15 },
 ] as const;
 
 const storageKey = "nadezhda-harvest-best";
@@ -141,7 +143,7 @@ export default function HarvestGame() {
   };
 
   return (
-    <div className="on-dark grid gap-8 rounded-[8px] bg-[var(--color-brand-strong)] p-6 text-white shadow-theme md:p-8 lg:grid-cols-[0.9fr_1.1fr]">
+    <div className="on-dark harvest-game grid gap-8 rounded-[8px] p-6 text-white shadow-theme md:p-8 lg:grid-cols-[0.9fr_1.1fr]">
       <div>
         <p className="text-sm font-bold uppercase tracking-[0.18em] text-[var(--color-accent)]">{t.game.eyebrow}</p>
         <h3 className="mt-4 text-3xl font-extrabold">{t.game.title}</h3>

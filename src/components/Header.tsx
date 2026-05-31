@@ -11,6 +11,7 @@ const navItems = [
   { to: "/products", key: "products" },
   { to: "/suppliers", key: "suppliers" },
   { to: "/careers", key: "careers" },
+  { to: "/game", key: "game" },
 ] as const;
 
 const linkClass = ({ isActive }: { isActive: boolean }) =>

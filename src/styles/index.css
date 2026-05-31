@@ -255,3 +255,40 @@ select {
 .modal-backdrop {
   background: rgba(4, 12, 7, 0.66);
 }
+
+.game-promo {
+  background:
+    linear-gradient(110deg, color-mix(in srgb, var(--color-surface) 94%, transparent), color-mix(in srgb, var(--color-brand-soft) 88%, transparent)),
+    repeating-linear-gradient(170deg, transparent 0 24px, rgba(201, 147, 43, 0.1) 24px 26px);
+  border: 1px solid var(--color-border);
+}
+
+.game-page-hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    linear-gradient(110deg, rgba(16, 47, 29, 0.96), rgba(16, 47, 29, 0.68)),
+    url("https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=1900&q=84");
+  background-position: center;
+  background-size: cover;
+}
+
+.game-page-field {
+  background:
+    repeating-linear-gradient(174deg, transparent 0 34px, color-mix(in srgb, var(--color-accent) 12%, transparent) 34px 36px),
+    var(--color-page);
+}
+
+.harvest-game {
+  background: linear-gradient(135deg, #174427, #255f35 58%, #3b6f37);
+}
+
+.harvest-board {
+  background:
+    repeating-linear-gradient(170deg, rgba(233, 200, 111, 0.18) 0 2px, transparent 2px 24px),
+    rgba(10, 39, 20, 0.52);
+}
+
+.harvest-cell {
+  background: rgba(255, 255, 255, 0.1);
+}

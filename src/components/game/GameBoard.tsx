@@ -31,7 +31,7 @@ type GameBoardProps = {
 export default function GameBoard({ cells, columns, items, feedback, onCollect, disabled, labels }: GameBoardProps) {
   return (
     <div
-      className="grid gap-3 self-center"
+      className="harvest-board grid gap-3 self-center rounded-[8px] p-3 md:p-4"
       style={{
         gridTemplateColumns: `repeat(${columns}, minmax(0, 1fr))`,
       }}
@@ -41,7 +41,7 @@ export default function GameBoard({ cells, columns, items, feedback, onCollect, 
         const cellFeedback = feedback.filter((candidate) => candidate.cell === cell);
 
         return (
-          <div key={cell} className="relative aspect-square min-h-20 rounded-[8px] border border-white/10 bg-white/8 p-1">
+          <div key={cell} className="harvest-cell relative aspect-square min-h-20 rounded-[8px] border border-white/10 p-1">
             <AnimatePresence>
               {item && (
                 <motion.button
@@ -56,7 +56,7 @@ export default function GameBoard({ cells, columns, items, feedback, onCollect, 
                   exit={{ scale: 0.2, opacity: 0, rotate: 10 }}
                   whileTap={{ scale: 0.9 }}
                   className={[
-                    "absolute inset-2 flex items-center justify-center rounded-[8px] text-xl font-extrabold shadow-lg transition md:text-2xl",
+                    "absolute inset-2 flex items-center justify-center rounded-[8px] text-3xl font-extrabold shadow-lg transition md:text-4xl",
                     item.useful
                       ? "bg-[var(--color-accent)] text-[#102f1d] shadow-black/20"
                       : "bg-[#8b2f2f] text-white shadow-black/24",
